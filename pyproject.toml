@@ -41,7 +41,7 @@ urls.repository = "https://github.com/ultrasphere-dev/ie-circle"
 dev = [
   "coverage",
   "packaging-34j[test]",
-  "pytest-xdist>=3.8",
+  "pytest-xdist>=3.9.0",
   "torch>=2.11",
   "ty>=0.0.34",
 ]
